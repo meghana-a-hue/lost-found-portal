@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Lost Item</title>
+    <link rel="stylesheet" type="text/css" href="../static/style.css">
+</head>
+<body>
+    <h1>Report Lost Item</h1>
+    <form action="/report_lost" method="post" enctype="multipart/form-data">
+        Item Name: <input type="text" name="item_name" required><br>
+        Description: <textarea name="description" required></textarea><br>
+        Location: <input type="text" name="location" required><br>
+        Upload Image: <input type="file" name="image" accept="image/*"><br>
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+    <a href="home.html">Back to Home</a>
+</body>
+</html>

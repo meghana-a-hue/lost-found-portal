@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Lost Items</title>
+</head>
+<body>
+    <h1>Submitted Lost Items</h1>
+    <a href="{{ url_for('home') }}">Back to Home</a>
+    <hr>
+
+    {% if items %}
+        {% for item in items %}
+            <p>Name: {{ item[0] }}</p>
+            <p>Description: {{ item[1] }}</p>
+            <p>Location: {{ item[2] }}</p>
+            <p>Image: {{ item[3] }}</p>
+            <hr>
+        {% endfor %}
+    {% else %}
+        <p>No items have been submitted yet.</p>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lost & Found Portal</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Welcome to Lost & Found Portal</h1>
+
+    <div class="nav-buttons">
+        <a href="{{ url_for('report_lost') }}">
+            <button>Report Lost Item</button>
+        </a>
+
+        <a href="{{ url_for('view_items') }}">
+            <button>View Submitted Items</button>
+        </a>
+    </div>
+</body>
+</html>
